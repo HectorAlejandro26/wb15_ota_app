@@ -1,0 +1,24 @@
+# Build outputs
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.list
+*.map
+
+# CubeMX temp
+.mxproject
+
+# LaTeX (keep compiled PDFs only)
+docs/*.tex
+docs/*.aux
+docs/*.log
+docs/*.out
+docs/*.toc
+docs/*.fls
+docs/*.fdb_latexmk
+docs/*.synctex.gz
+!docs/*.pdf
