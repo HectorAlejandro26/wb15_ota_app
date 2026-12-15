@@ -41,7 +41,6 @@
 
 /* Private variables ---------------------------------------------------------*/
 
-static uint32_t delay = 250;
 IPCC_HandleTypeDef hipcc;
 
 RTC_HandleTypeDef hrtc;
@@ -359,7 +358,23 @@ static void MX_GPIO_Init(void)
 }
 
 /* USER CODE BEGIN 4 */
-
+void BSP_PB_Callback(Button_TypeDef Button)
+{
+  switch (Button)
+  {
+    case BUTTON_SW1:
+      APP_Blink_NextSpeed();
+      break;
+    case BUTTON_SW2:
+      APP_Blink_NextLed();
+      break;
+    case BUTTON_SW3:
+      APP_Enter_OTA_Mode();
+      break;
+    default:
+      break;
+  }
+}
 /* USER CODE END 4 */
 
 /**
